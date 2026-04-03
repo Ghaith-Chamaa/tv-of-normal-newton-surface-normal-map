@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# FEniCS / mesh outputs (generated at runtime)
+*.h5
+*.xdmf
+*.vtu
+*.pvd
+
+# Bridge intermediate data (generated at runtime)
+bridge_data.npy
+result.npy
+output/
+
+# OS
+.DS_Store
+Thumbs.db

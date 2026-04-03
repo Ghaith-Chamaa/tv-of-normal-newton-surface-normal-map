@@ -1,0 +1,29 @@
+This project includes third-party code with its own license:
+
+================================================================================
+Frankot-Chellappa Algorithm (_frankot_chellappa.py)
+================================================================================
+
+Original authors: Walan Grizolli
+Original project: TomoPy / wavepy (UChicago Argonne, LLC)
+License: BSD 3-Clause
+
+The full original copyright notice and license text is preserved in the
+original source file at:
+  https://github.com/aps-7bm/wavepy/blob/master/wavepy/surface_from_grad.py
+
+The algorithm has no standalone PyPI package.
+Only the functions required by this bridge are retained.
+
+================================================================================
+tv-of-normal-newton-code (git submodule)
+================================================================================
+
+Authors: Lukas Baumgaertner et al.
+Paper: "Mesh Denoising and Inpainting using the Total Variation of the Normal
+       and a Shape Newton Approach" (arXiv:2012.11748v2)
+Repository: https://github.com/LukasBaumgaertner/tv-of-normal-newton-code
+
+This repository is referenced as a git submodule and is NOT redistributed
+as part of this package. Users obtain it directly from the upstream source
+via `git submodule update --init`.

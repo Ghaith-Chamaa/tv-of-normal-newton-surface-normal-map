@@ -1,0 +1,3 @@
+[submodule "tv-of-normal-newton-code"]
+	path = tv-of-normal-newton-code
+	url = https://github.com/LukasBaumgaertner/tv-of-normal-newton-code.git
